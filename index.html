@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grp-6-standalone project</title>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+    <link rel="stylesheet" href="temperature.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <Header class="nav">
+            <div class="nav__header--icon">
+                <i class="fa-regular fa-temperature-three-quarters"></i>
+                <i class="ph ph-thermometer-simple"></i>
+            </div>
+            <div class="nav__header--text">
+            <h1 class="navTitle"> Diamond-Temp</h1>
+            <h2 class="navTitle">Converter</h2>
+            </div>
+        </Header>
+        <section class="main">
+            <input type="number" name="" id="mainTempInput" placeholder="Enter temperature value">
+            <div class="Select__container">
+                <select name="temp1" id="temp1">
+                    <option value="">from</option>
+                    <option value="Celsius">Celsius</option>
+                    <option value="Fahrenheit">Fahrenheit</option>
+                    <option value="kelvin">Kelvin</option>
+                </select>
+                <select name="temp2" id="temp2">
+                    <option value="">to</option>
+                    <option value="Celsius">Celsius</option>
+                    <option value="Fahrenheit">Fahrenheit</option>
+                    <option value="kelvin">Kelvin</option>
+                </select>
+            </div>
+            <button type="submit" class="convert__Btn" id="convert__Btn">Convert</button>
+            <button type="submit" class="convert__Btn" id="refresh__Btn">Refresh</button>
+        </section>
+        <div class="Converter__ResultPanel">
+            <h1 id="mainResult">
+                00.00
+            </h1>
+            <p>
+                Celsius: <span id="celsius__result"> 00.00</span>°C
+            </p>
+            <p>
+                Fahrenheit: <span id="fahrenheit__result"> 00.00</span>°F
+            </p>
+            <p>
+                Kelvin: <span id="kelvin__result"> 00.00</span>K
+            </p>
+        </div>
+    </div>
+<script src="temperature.js" type="text/javascript" charset="utf-8"></script>
+</body>
+
+</html>
